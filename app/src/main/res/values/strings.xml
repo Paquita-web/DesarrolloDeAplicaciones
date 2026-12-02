@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReservaTalleres</string>
+
+    <string-array name="talleres_array">
+        <item>Selecciona un taller</item>
+        <item>Programación Android</item>
+        <item>Diseño gráfico</item>
+        <item>Fotografía</item>
+        <item>Robótica</item>
+    </string-array>
+</resources>
